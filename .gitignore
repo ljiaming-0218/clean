@@ -1,0 +1,35 @@
+# ===== 数据与运行产物 =====
+# 快照、语料、review、发布产物、registry 等全部本地数据
+workspace/
+
+# 各类备份 / 历史版本 / 回收目录
+_merge_backup/
+_backup_*/
+_trash/
+*_backup_*/
+*_trash/
+
+# 本地环境配置（含服务地址等，不入库）
+.env
+*.env
+!.env.example
+
+# ===== Python 缓存 =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# ===== WorkBuddy 内部数据 =====
+.workbuddy/
+
+# ===== 编辑器 / 系统 =====
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ===== 日志 =====
+*.log

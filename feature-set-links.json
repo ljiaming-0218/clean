@@ -1,0 +1,56 @@
+{
+  "source_page": "https://developer.dji.com/doc/cloud-api-tutorial/cn/feature-set/pilot-feature-set/pilot-situation-awareness.html",
+  "discovered_at": "2026-12-09T10:41:41+08:00",
+  "method": "playwright / msedge headless, rendered DOM, sidebar group 功能集合",
+  "notes": [
+    "侧栏顶级分组为「功能集合」，下含两个子分组：Pilot 功能集、机场/地面站功能集。",
+    "已排除版本/语言切换链接（v1.22、English、中文）与页内 # 锚点。",
+    "slug 按现有 prepare_web.py 规则（URL path stem）计算；pilot/drc.html 与 dock/drc.html 会撞名，需改用带父目录的复合 slug。"
+  ],
+  "groups": [
+    {
+      "group": "Pilot 功能集",
+      "path_prefix": "/doc/cloud-api-tutorial/cn/feature-set/pilot-feature-set/",
+      "count": 9,
+      "pages": [
+        {"title": "Pilot 上云", "slug": "pilot-access-to-cloud", "href": "/doc/cloud-api-tutorial/cn/feature-set/pilot-feature-set/pilot-access-to-cloud.html", "url": "https://developer.dji.com/doc/cloud-api-tutorial/cn/feature-set/pilot-feature-set/pilot-access-to-cloud.html"},
+        {"title": "态势感知", "slug": "pilot-situation-awareness", "href": "/doc/cloud-api-tutorial/cn/feature-set/pilot-feature-set/pilot-situation-awareness.html", "url": "https://developer.dji.com/doc/cloud-api-tutorial/cn/feature-set/pilot-feature-set/pilot-situation-awareness.html", "is_source_page": true},
+        {"title": "直播功能", "slug": "pilot-livestream", "href": "/doc/cloud-api-tutorial/cn/feature-set/pilot-feature-set/pilot-livestream.html", "url": "https://developer.dji.com/doc/cloud-api-tutorial/cn/feature-set/pilot-feature-set/pilot-livestream.html"},
+        {"title": "地图元素", "slug": "pilot-map-elements", "href": "/doc/cloud-api-tutorial/cn/feature-set/pilot-feature-set/pilot-map-elements.html", "url": "https://developer.dji.com/doc/cloud-api-tutorial/cn/feature-set/pilot-feature-set/pilot-map-elements.html"},
+        {"title": "媒体管理", "slug": "pilot-media-management", "href": "/doc/cloud-api-tutorial/cn/feature-set/pilot-feature-set/pilot-media-management.html", "url": "https://developer.dji.com/doc/cloud-api-tutorial/cn/feature-set/pilot-feature-set/pilot-media-management.html"},
+        {"title": "航线管理", "slug": "pilot-wayline-management", "href": "/doc/cloud-api-tutorial/cn/feature-set/pilot-feature-set/pilot-wayline-management.html", "url": "https://developer.dji.com/doc/cloud-api-tutorial/cn/feature-set/pilot-feature-set/pilot-wayline-management.html"},
+        {"title": "通过 JSBridge 获取日志", "slug": "pull-pilot-log", "href": "/doc/cloud-api-tutorial/cn/feature-set/pilot-feature-set/pull-pilot-log.html", "url": "https://developer.dji.com/doc/cloud-api-tutorial/cn/feature-set/pilot-feature-set/pull-pilot-log.html"},
+        {"title": "打开第三方 App", "slug": "pilot-third-party-app", "href": "/doc/cloud-api-tutorial/cn/feature-set/pilot-feature-set/pilot-third-party-app.html", "url": "https://developer.dji.com/doc/cloud-api-tutorial/cn/feature-set/pilot-feature-set/pilot-third-party-app.html"},
+        {"title": "指令飞行/远程控制", "slug": "drc", "href": "/doc/cloud-api-tutorial/cn/feature-set/pilot-feature-set/drc.html", "url": "https://developer.dji.com/doc/cloud-api-tutorial/cn/feature-set/pilot-feature-set/drc.html", "slug_collision": "dock/drc.html"}
+      ]
+    },
+    {
+      "group": "机场/地面站功能集",
+      "path_prefix": "/doc/cloud-api-tutorial/cn/feature-set/dock-feature-set/",
+      "count": 14,
+      "pages": [
+        {"title": "设备上云", "slug": "dock-access-to-cloud", "href": "/doc/cloud-api-tutorial/cn/feature-set/dock-feature-set/dock-access-to-cloud.html", "url": "https://developer.dji.com/doc/cloud-api-tutorial/cn/feature-set/dock-feature-set/dock-access-to-cloud.html"},
+        {"title": "设备管理", "slug": "dock-device-management", "href": "/doc/cloud-api-tutorial/cn/feature-set/dock-feature-set/dock-device-management.html", "url": "https://developer.dji.com/doc/cloud-api-tutorial/cn/feature-set/dock-feature-set/dock-device-management.html"},
+        {"title": "直播功能", "slug": "dock-livestream", "href": "/doc/cloud-api-tutorial/cn/feature-set/dock-feature-set/dock-livestream.html", "url": "https://developer.dji.com/doc/cloud-api-tutorial/cn/feature-set/dock-feature-set/dock-livestream.html"},
+        {"title": "媒体管理", "slug": "dock-media-management", "href": "/doc/cloud-api-tutorial/cn/feature-set/dock-feature-set/dock-media-management.html", "url": "https://developer.dji.com/doc/cloud-api-tutorial/cn/feature-set/dock-feature-set/dock-media-management.html"},
+        {"title": "航线管理", "slug": "dock-wayline-management", "href": "/doc/cloud-api-tutorial/cn/feature-set/dock-feature-set/dock-wayline-management.html", "url": "https://developer.dji.com/doc/cloud-api-tutorial/cn/feature-set/dock-feature-set/dock-wayline-management.html"},
+        {"title": "HMS 功能", "slug": "hms", "href": "/doc/cloud-api-tutorial/cn/feature-set/dock-feature-set/hms.html", "url": "https://developer.dji.com/doc/cloud-api-tutorial/cn/feature-set/dock-feature-set/hms.html"},
+        {"title": "远程调试", "slug": "remote-debug", "href": "/doc/cloud-api-tutorial/cn/feature-set/dock-feature-set/remote-debug.html", "url": "https://developer.dji.com/doc/cloud-api-tutorial/cn/feature-set/dock-feature-set/remote-debug.html"},
+        {"title": "固件升级", "slug": "firmware-upgrade", "href": "/doc/cloud-api-tutorial/cn/feature-set/dock-feature-set/firmware-upgrade.html", "url": "https://developer.dji.com/doc/cloud-api-tutorial/cn/feature-set/dock-feature-set/firmware-upgrade.html"},
+        {"title": "远程日志", "slug": "remote-log", "href": "/doc/cloud-api-tutorial/cn/feature-set/dock-feature-set/remote-log.html", "url": "https://developer.dji.com/doc/cloud-api-tutorial/cn/feature-set/dock-feature-set/remote-log.html"},
+        {"title": "指令飞行/远程控制", "slug": "drc", "href": "/doc/cloud-api-tutorial/cn/feature-set/dock-feature-set/drc.html", "url": "https://developer.dji.com/doc/cloud-api-tutorial/cn/feature-set/dock-feature-set/drc.html", "slug_collision": "pilot-feature-set/drc.html"},
+        {"title": "自定义飞行区", "slug": "custom-flight-area", "href": "/doc/cloud-api-tutorial/cn/feature-set/dock-feature-set/custom-flight-area.html", "url": "https://developer.dji.com/doc/cloud-api-tutorial/cn/feature-set/dock-feature-set/custom-flight-area.html"},
+        {"title": "蛙跳任务", "slug": "multi-dock", "href": "/doc/cloud-api-tutorial/cn/feature-set/dock-feature-set/multi-dock.html", "url": "https://developer.dji.com/doc/cloud-api-tutorial/cn/feature-set/dock-feature-set/multi-dock.html"},
+        {"title": "AI目标识别", "slug": "ai-target-recognition", "href": "/doc/cloud-api-tutorial/cn/feature-set/dock-feature-set/ai-target-recognition.html", "url": "https://developer.dji.com/doc/cloud-api-tutorial/cn/feature-set/dock-feature-set/ai-target-recognition.html"},
+        {"title": "FTS 飞行终止系统", "slug": "fts", "href": "/doc/cloud-api-tutorial/cn/feature-set/dock-feature-set/fts.html", "url": "https://developer.dji.com/doc/cloud-api-tutorial/cn/feature-set/dock-feature-set/fts.html"}
+      ]
+    }
+  ],
+  "slug_collisions": [
+    {"slug": "drc", "urls": [
+      "https://developer.dji.com/doc/cloud-api-tutorial/cn/feature-set/pilot-feature-set/drc.html",
+      "https://developer.dji.com/doc/cloud-api-tutorial/cn/feature-set/dock-feature-set/drc.html"
+    ]}
+  ],
+  "total_pages": 23
+}

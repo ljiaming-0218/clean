@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>知识入库控制台</title>
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <strong>知识入库控制台</strong>
+      <span>网页文档 → 清洗 → 核验 → 向量知识库</span>
+    </div>
+    <nav id="tabs" class="tabs">
+      <button data-view="overview">概览</button>
+      <button data-view="collect">采集</button>
+      <button data-view="review">核验 <span class="tab-count" data-count="review"></span></button>
+      <button data-view="publish">发布 <span class="tab-count" data-count="publish"></span></button>
+      <button data-view="search">检索</button>
+    </nav>
+    <div class="header-right">
+      <div id="services" class="services"></div>
+      <label class="config-switch" title="决定发布、回退、检索读写哪个库">目标库
+        <select id="config-select">
+          <option value="sandbox">沙箱</option>
+          <option value="project">正式库</option>
+        </select>
+      </label>
+      <button class="icon-btn" data-action="open-help" title="使用说明">?</button>
+    </div>
+  </header>
+
+  <main id="main"></main>
+
+  <div id="dock" class="dock"></div>
+  <div id="toasts" class="toasts"></div>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-box">
+      <h3 id="modal-title"></h3>
+      <p id="modal-text"></p>
+      <input id="modal-input" type="text" autocomplete="off" hidden>
+      <p id="modal-error" class="field-error hidden"></p>
+      <div class="modal-actions">
+        <button class="btn" data-action="modal-cancel">取消</button>
+        <button class="btn primary" data-action="modal-confirm">确认</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="help-modal" class="modal hidden">
+    <div class="modal-box help-box">
+      <h3>使用说明</h3>
+      <h4>整体流程</h4>
+      <p><b>采集</b>网页 → 自动<b>清洗分块</b> → 人工<b>核验</b>并批准 → <b>合并</b>所有已批准页面 → <b>发布</b>为新的索引版本 → <b>检索</b>验证能否召回。</p>
+      <h4>核验页怎么用</h4>
+      <p>左栏选页面，中栏选块，右栏看正文。内容不对就点「修正」直接改；看完一页后在顶部填写批准依据，点「批准本页」。
+        批准是按整页进行的，修正过的块会回到待批准，需要重新批准。中栏可用 <kbd>J</kbd>/<kbd>K</kbd> 或方向键切换块。</p>
+      <h4>沙箱和正式库</h4>
+      <p><b>沙箱</b>写到 <span class="mono">workspace/sandbox-data</span> 和独立的 Milvus 集合，用来试错。
+        <b>正式库</b>是业务实际使用的索引。发布和回退前请看清右上角的目标库；正式库发布需要输入确认词。</p>
+      <h4>后台任务</h4>
+      <p>采集、分块、批准、发布都在后台运行。右下角的任务栏显示进度，点开可以看日志，任务结束会有提示。</p>
+      <div class="modal-actions">
+        <button class="btn primary" data-action="close-help">知道了</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/assets/app.js"></script>
+</body>
+</html>
